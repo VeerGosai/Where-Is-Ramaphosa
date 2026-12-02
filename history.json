@@ -2480,5 +2480,12 @@
     "destination_time": "04:29PM SAST",
     "destination_date": "Sat 28-Nov-2026",
     "timestamp": "2026-11-28T16:07:59.671Z"
+  },
+  {
+    "departing": "Bhisho, South Africa",
+    "destination": "Pretoria, South Africa",
+    "destination_time": "04:29PM SAST",
+    "destination_date": "Sat 28-Nov-2026",
+    "timestamp": "2026-12-02T08:14:24.553Z"
   }
 ]
